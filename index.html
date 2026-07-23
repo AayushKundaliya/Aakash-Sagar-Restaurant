@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>आKASH साGAR | Premium Pav Bhaji · Kalbadevi, Mumbai</title>
+    
+    <meta name="description" content="आKASH साGAR at Kalbadevi, Mumbai - Best Pav Bhaji, Pulao, Thali and more. Premium North Indian & Chinese cuisine. Rated 4.3.">
+    <meta name="keywords" content="Pav Bhaji, Mumbai restaurant, आKASH साGAR, Kalbadevi">
+    <meta name="author" content="आKASH साGAR">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:title" content="आKASH साGAR | Premium Pav Bhaji · Kalbadevi">
+    <meta property="og:description" content="Experience the magic of Mumbai's finest street food.">
+    <meta property="og:image" content="hero-bg.jpg">
+    <meta property="og:url" content="https://www.zomato.com/mumbai/akash-sagar-kalbadevi">
+    <meta property="og:type" content="restaurant">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">आKASH <span>साGAR</span></div>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#fusion">The Fusion</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Testimonials</a>
+        <a href="#reserve">Reserve</a>
+        <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+        <button class="reserve-btn" id="navReserveBtn">Reserve Table</button>
+        <button class="order-btn" id="navOrderBtn">Order Online</button>
+    </div>
+    <button class="mobile-toggle" id="menuToggle">☰</button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="closeMenu">✕</button>
+    <a href="#home">Home</a>
+    <a href="#fusion">The Crucible</a>
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Testimonials</a>
+    <a href="#reserve">Reserve</a>
+    <a href="#contact">Contact</a>
+    <button class="mobile-order-btn" id="mobileOrderBtn">Order Online</button>
+</div>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="hero-badge">EST. 1995</div>
+        <h1>आKASH <span>साGAR</span></h1>
+        <div class="hero-divider"></div>
+        <p class="hero-tagline">Fast. Fresh. Authentic Mumbai.</p>
+        <div class="hero-stats">
+            <div class="stat"><span class="stat-value">4.3</span><span class="stat-label">★ 613+ ratings</span></div>
+            <div class="stat"><span class="stat-value">15-20</span><span class="stat-label">min delivery</span></div>
+            <div class="stat"><span class="stat-value">₹350</span><span class="stat-label">for two</span></div>
+            <div class="stat"><span class="stat-value" id="openStatus">Open Now</span><span class="stat-label">daily</span></div>
+        </div>
+        <div class="hero-actions">
+            <button class="primary-btn" id="scrollToFusion">Experience The Crucible</button>
+            <button class="secondary-btn" id="heroReserveBtn">Reserve Table</button>
+        </div>
+    </div>
+</section>
+
+<!-- BLAST FUSION SECTION - CINEMATIC -->
+<section id="fusion" class="fusion-section">
+    <div class="fusion-container">
+        <div class="fusion-header">
+            <span class="fusion-label">THE ALCHEMY</span>
+            <h2>Where Flavors <span>Collide</span></h2>
+        </div>
+        
+        <div class="blast-stage" id="blastStage">
+            <!-- 6 Ingredients -->
+            <div class="ingredient" data-ingredient="onion" id="ingOnion">
+                <img src="onion.jpg" alt="Onion">
+                <span class="ing-label">Onion</span>
+            </div>
+            <div class="ingredient" data-ingredient="tomato" id="ingTomato">
+                <img src="tomato.jpg" alt="Tomato">
+                <span class="ing-label">Tomato</span>
+            </div>
+            <div class="ingredient" data-ingredient="capsicum" id="ingCapsicum">
+                <img src="capsicum.jpg" alt="Capsicum">
+                <span class="ing-label">Capsicum</span>
+            </div>
+            <div class="ingredient" data-ingredient="butter" id="ingButter">
+                <img src="butter.jpg" alt="Butter">
+                <span class="ing-label">Butter</span>
+            </div>
+            <div class="ingredient" data-ingredient="pav" id="ingPav">
+                <img src="pav.jpg" alt="Pav">
+                <span class="ing-label">Fresh Pav</span>
+            </div>
+            <div class="ingredient" data-ingredient="coriander" id="ingCoriander">
+                <img src="coriander.jpg" alt="Coriander">
+                <span class="ing-label">Fresh Coriander</span>
+            </div>
+            
+            <!-- Blast Effect Container -->
+            <div class="blast-flash" id="blastFlash"></div>
+            <canvas class="particle-canvas" id="particleCanvas"></canvas>
+            
+            <!-- Final Dish -->
+            <div class="final-dish-container" id="finalDishContainer">
+                <div class="dish-glow-ring"></div>
+                <img class="final-dish-img" id="finalDishImg" src="pav-bhaji.jpg" alt="Signature Pav Bhaji">
+                <div class="aroma-particles" id="aromaParticles"></div>
+            </div>
+        </div>
+        
+        <!-- Progress & Messages -->
+        <div class="fusion-progress">
+            <div class="progress-bar-container">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="fusion-message" id="fusionMessage">Ingredients gathering...</div>
+            <div class="fusion-subtext" id="fusionSubtext">Scroll to witness the alchemy</div>
+        </div>
+    </div>
+</section>
+
+<!-- SEARCH & FILTERS -->
+<section class="search-section">
+    <div class="container">
+        <div class="search-wrapper">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search menu...">
+                <button id="searchBtn">Search</button>
+            </div>
+            <div class="filter-group">
+                <button class="filter-chip active" data-filter="all">All Dishes</button>
+                <button class="filter-chip" data-filter="bestseller">Bestsellers</button>
+                <button class="filter-chip" data-filter="spicy">Signature Spice</button>
+                <button class="filter-chip" data-filter="veg">Pure Veg</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="menu-section">
+    <div class="container">
+        <div class="section-label">CURATED FOR YOU</div>
+        <h2 class="section-title">Our <span>Signature</span> Selection</h2>
+        <div class="menu-grid" id="menuGrid"></div>
+    </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section id="reviews" class="reviews-section">
+    <div class="container">
+        <div class="section-label">TESTIMONIALS</div>
+        <h2 class="section-title">What <span>Patrons</span> Say</h2>
+        <div class="reviews-layout">
+            <div class="review-form-panel">
+                <h3>Share Your Experience</h3>
+                <form id="reviewForm">
+                    <input type="text" id="reviewerName" placeholder="Your name" class="input-field">
+                    <div class="rating-select">
+                        <span class="rating-label">Your rating</span>
+                        <div class="stars" id="starRating">
+                            <span data-value="1">☆</span><span data-value="2">☆</span><span data-value="3">☆</span><span data-value="4">☆</span><span data-value="5">☆</span>
+                        </div>
+                        <input type="hidden" id="ratingValue" value="5">
+                    </div>
+                    <textarea id="reviewText" rows="3" placeholder="Describe your experience..." class="input-field"></textarea>
+                    <button type="submit" class="submit-review">Submit Review</button>
+                </form>
+            </div>
+            <div class="reviews-feed" id="reviewsList"></div>
+        </div>
+    </div>
+</section>
+
+<!-- RESERVE SECTION -->
+<section id="reserve" class="reserve-section">
+    <div class="container">
+        <div class="reserve-card">
+            <div class="reserve-icon">⌛</div>
+            <h2>Secure Your Table</h2>
+            <p class="reserve-subtitle">Experience आKASH साGAR in person</p>
+            <form id="reserveForm" class="reserve-form">
+                <div class="form-row">
+                    <div class="form-group"><label>Full name</label><input type="text" id="reserveName" placeholder="Your name" required></div>
+                    <div class="form-group"><label>Phone number</label><input type="tel" id="reservePhone" placeholder="+91 XXXXX XXXXX" required></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Date</label><input type="date" id="reserveDate" required></div>
+                    <div class="form-group"><label>Time</label><select id="reserveTime" required><option value="">Select time</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option></select></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Guests</label><select id="reserveGuests" required><option value="1">1 person</option><option value="2">2 persons</option><option value="3">3 persons</option><option value="4">4 persons</option><option value="5">5 persons</option><option value="6">6+ persons</option></select></div>
+                    <div class="form-group"><label>Special request (optional)</label><input type="text" id="reserveRequest" placeholder="Dietary preferences"></div>
+                </div>
+                <button type="submit" class="reserve-action">Confirm Reservation</button>
+            </form>
+            <div id="reserveStatus" class="reserve-feedback"></div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Visit Us</h3>
+                <p class="address">
+                25, Ramwadi, Kalbadevi Road,<br>Mumbai - 400002
+                </p>
+                <div class="contact-detail"><span class="detail-icon">📞</span><a href="tel:+919987654321">+91 99876 54321</a></div>
+                <div class="contact-detail"><span class="detail-icon">✉️</span><a href="mailto:hello@akashsagar.com">hello@akashsagar.com</a></div>
+                <div class="contact-detail"><span class="detail-icon">⌚</span><span>Mon-Sat: 12PM–1AM, 1PM–4PM, 6:30PM–12AM<br>Sun: 12PM–1AM, 1PM–4PM, 5:45PM–12AM</span></div>
+                <a href="https://wa.me/919987654321" class="whatsapp-link" target="_blank">Order on WhatsApp →</a>
+            </div>
+            <div class="map-container">
+                <iframe src="https://maps.google.com/maps?q=25%2C%20Ramwadi%20Kalbadevi%20Road%20Mumbai&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" title="Restaurant location"></iframe>
+                <a href="https://maps.google.com/?q=25+Ramwadi+Kalbadevi+Road+Mumbai" target="_blank" class="direction-link">Get directions →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand"><div class="logo footer-logo">आKASH <span>साGAR</span></div><p>Premium Indian & Chinese cuisine since 1995</p></div>
+            <div class="footer-copyright"><p>© 2026 आKASH साGAR — All rights reserved</p></div>
+        </div>
+    </div>
+</footer>
+
+<div id="toastContainer" class="toast-container"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
