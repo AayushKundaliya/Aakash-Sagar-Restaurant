@@ -208,15 +208,15 @@ function getTargetPositions() {
     // ============================================
     
     const menuItems = [
-        { name: "Pav Bhaji", price: "₹149", category: "bestseller", img: "pav-bhaji.jpg" },
-        { name: "Hakka Noodles", price: "₹179", category: "", img: "noodles.jpg" },
-        { name: "Paneer Chilly", price: "₹229", category: "bestseller spicy", img: "paneer-chilly.jpg" },
-        { name: "Veg Biryani", price: "₹199", category: "", img: "biryani.jpg" },
-        { name: "Tomato Soup", price: "₹99", category: "", img: "tomato-soup.jpg" },
-        { name: "Spring Roll", price: "₹129", category: "", img: "spring-roll.jpg" },
-        { name: "Cheese Pav Bhaji", price: "₹179", category: "bestseller", img: "cheese-pav.jpg" },
-        { name: "Jeera Pulao", price: "₹149", category: "", img: "pulao.jpg" },
-        { name: "Special Thali", price: "₹299", category: "bestseller", img: "thali.jpg" }
+        { name: "Pav Bhaji", price: "₹149", category: "bestseller", img: "Images/pav-bhaji.jpg" },
+        { name: "Hakka Noodles", price: "₹179", category: "", img: "Images/noodles.jpg" },
+        { name: "Paneer Chilly", price: "₹229", category: "bestseller spicy", img: "Images/paneer-chilly.jpg" },
+        { name: "Veg Biryani", price: "₹199", category: "", img: "Images/biryani.jpg" },
+        { name: "Tomato Soup", price: "₹99", category: "", img: "Images/tomato-soup.jpg" },
+        { name: "Spring Roll", price: "₹129", category: "", img: "Images/spring-roll.jpg" },
+        { name: "Cheese Pav Bhaji", price: "₹179", category: "bestseller", img: "Images/cheese-pav.jpg" },
+        { name: "Jeera Pulao", price: "₹149", category: "", img: "Images/pulao.jpg" },
+        { name: "Special Thali", price: "₹299", category: "bestseller", img: "Images/thali.jpg" }
     ];
     
     let currentFilter = "all", currentSearch = "";
